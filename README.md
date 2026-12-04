@@ -94,6 +94,8 @@ While building this project, I got hands-on experience with PDF processing, text
 
 This project is one of my first steps into building applications using Generative AI and RAG.
 
+live URL:https://ragbuddy-ai.streamlit.app/
+
 ## Author
 
 Maanesha
